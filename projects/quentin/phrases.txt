@@ -1,0 +1,191 @@
+190 phrases, avg 3.02157894736842
+0|0|0.0|2.2| You'd live in a world where the sun never set,
+1|10|2.5|2.3| and one day you'd walk to the very
+2|18|4.8|2.5| edge of the light just to see a single night.
+3|28|7.6|1.6| It's 6 40 p .m.
+4|33|9.2|1.9| and you're on the roof with your daughter Luna,
+5|42|11.5|2.8| watching the last sunset of her life. She's six.
+6|51|14.7|3.9| She has a half -eaten popsicle and a missing front tooth. The sky is orange,
+7|66|18.8|2.2| then pink, then a deep, slow purple,
+8|73|21.4|5.0| and she's swinging her feet over the edge of a chair like it's the best show on earth. Dad,
+9|92|26.7|3.5| she says. Where does the sun sleep? You open your mouth to answer.
+10|105|30.7|4.4| You've given this answer a hundred times. The earth spins. The sun doesn't go anywhere.
+11|120|35.3|5.1| It just feels like it does. But tonight, you don't finish the sentence. It's hanging on the horizon.
+12|138|40.8|4.4| Fat, fat, red, glowing, and it isn't moving. You check your phone.
+13|150|45.6|3.8| 6 40. You check again at 7. Same sky. At 8?
+14|161|49.8|4.2| Luna's asleep in your lap, and the sun hasn't dropped an inch. At 9?
+15|175|54.2|2.7| The neighbors are on their balconies pointing. At midnight,
+16|184|57.3|2.6| the whole street is standing outside in pajamas,
+17|192|60.3|4.9| staring at a sky that will not go dark. By morning, the news confirms it.
+18|207|65.6|2.5| Earth is slowing down. Nobody knows why.
+19|214|68.4|4.3| Scientists argue about it for weeks. It doesn't matter. What matters is the math.
+20|228|72.9|4.1| Right now, earth spins once every 24 hours. That's what a day is.
+21|241|77.0|3.7| If it spins slower, a day gets longer. And if it keeps slowing,
+22|254|81.1|3.6| there's only one place it ends. It stops spinning. Completely.
+23|264|85.1|3.9| One side of the planet facing the sun forever. The other side facing nothing.
+24|278|89.3|3.3| Space scientists have a name for worlds like that, tidally locked.
+25|289|93.0|4.0| They think many of the planets orbiting small red stars are exactly like this.
+26|303|97.4|2.4| One side burning. One side frozen.
+27|309|100.2|1.9| And a thin ring of twilight in between.
+28|317|102.5|2.3| Welcome to the world where the sun never sets.
+29|326|105.2|1.5| At first, it feels like a vacation.
+30|333|107.1|4.2| Days stretch to 30 hours. Then 40. Then three days. Then a week.
+31|346|111.6|1.6| Offices don't know when to open.
+32|352|113.7|1.8| Schools can't tell when to close.
+33|358|116.0|2.9| A man in your building opens a pizza shop that serves breakfast,
+34|370|119.4|3.0| lunch, and dinner all at the same time. He calls it whenever.
+35|382|122.8|2.3| You've never slept so badly in your life.
+36|390|125.4|4.9| Because here's the thing about the human body. It doesn't run on a clock. It runs on light.
+37|408|130.7|4.9| Deep inside your brain, a tiny group of cells watches the sun and tells you when to wake up,
+38|427|136.0|4.4| when to eat, and when to feel tired. And without a sunset, they get confused.
+39|442|140.8|0.8| In 1962,
+40|444|142.0|2.6| a French scientist named Michel Sifra lived in a
+41|453|144.6|2.8| cave for two months with no clock and no sunlight.
+42|463|147.8|3.0| When his team finally called him out after 63 days,
+43|473|151.1|2.7| he thought only 34 had passed. In his head,
+44|482|154.2|1.8| he'd lost est almost a whole month.
+45|489|156.4|4.1| His body had quietly stretched the day into something longer than 24 hours.
+46|502|160.9|3.4| It had no idea what time it was, and neither does yours.
+47|514|164.6|1.6| Even in Antarctica's,
+48|517|166.5|3.3| scientists who live through months of endless summer daylight cover
+49|527|169.8|3.2| their windows with blackout curtains just to feel normal.
+50|536|173.4|3.1| Some people in northern Norway love their midnight sun.
+51|545|176.8|3.0| One island there actually asked to be declared a time
+52|555|179.8|4.4| -free zone where nobody has to worry about clocks. You'd think that's a dream.
+53|569|184.6|2.0| It isn't. A dream has an end.
+54|576|187.0|4.2| By week three, people stop sleeping at normal times. They sleep when they collapse.
+55|590|191.5|1.6| They wake up when something screams.
+56|596|193.5|2.4| Doctors tell everyone to build a routine, anything,
+57|604|196.3|3.8| a meal, a walk, a song, to trick the body into believing in the day.
+58|619|200.5|1.4| You start a ritual with Luna.
+59|625|202.4|4.8| Every night, you tell her the sun is going to bed. You turn off the lights. You read a story.
+60|645|207.7|1.8| You make a very dumb sound effect.
+61|652|209.9|1.9| She says that isn't what the sun does.
+62|660|212.2|4.1| You say it does in this house. By month three, the days are longer than the seasons.
+63|677|216.7|1.0| In some parts of the world,
+64|683|218.0|3.2| the sun hasn't moved for weeks. It's creeping, slowly,
+65|692|221.7|2.0| like a hand on the world's slowest clock.
+66|700|224.0|2.2| And the planet underneath it starts to change.
+67|708|226.6|4.5| The side facing the sun begins to bake. Rivers evaporate, crops wither.
+68|720|231.1|4.4| Oceans warm and rise into huge storms that circle for weeks. Meanwhile,
+69|732|235.9|2.9| on the opposite side of the planet, the night begins to freeze.
+70|744|239.1|2.3| Scientists say it could eventually get so cold,
+71|752|241.7|1.8| even some of the air might turn to snow.
+72|761|243.9|3.3| Giant winds blow from the bright side to the dark side,
+73|772|247.3|3.1| carrying heat and moisture along a single narrow band.
+74|781|250.8|2.4| And right in the middle between the furnace and the freezer,
+75|792|253.6|3.5| there's a thin ring of dusk. It's called the Terminator,
+76|802|257.5|2.5| a world where the sun hangs forever on the horizon.
+77|812|260.5|4.2| It's the only place on earth where humans can survive. So the migration begins,
+78|826|265.2|1.1| the biggest in history.
+79|830|266.8|4.8| Billions of people leaving the burning side, walking toward the line. You pack a bag,
+80|845|272.1|1.1| you pack Luna's blanket,
+81|849|273.7|4.1| you tell her you're going on a very long camping trip. And you call your brother.
+82|865|278.3|2.3| His name is Theo, he's an astronomer.
+83|872|281.0|4.1| He's the kind of person who gets so excited about the sky that he forgets to eat.
+84|889|285.5|4.8| When you were kids, he made you lie on the roof and count shooting stars. When he got older,
+85|908|290.5|2.8| he built his own telescope. He called it Gertrude.
+86|917|293.7|1.4| You haven't spoken in a year.
+87|923|295.5|5.1| I'm heading for the belt, you tell him. Where are you? There's a long pause. On the dark side, he says,
+88|944|300.9|3.0| I'm at the observatory. You laugh. Of course he is.
+89|954|304.3|1.7| The dark side is going to freeze, I know.
+90|963|306.5|4.2| But it's the only place left to see the sky. You don't understand, not yet.
+91|978|311.1|1.9| Remember Gertrude. Quick pause.
+92|982|313.4|4.4| If the sun never set, would you stay in the light or move toward the dark? Drop it below.
+93|1001|318.3|4.3| The best comment is next week's A Paradise. It's more like a very long,
+94|1015|322.8|1.3| very crowded campsite.
+95|1018|324.5|2.4| A thousand miles of tents, soup lines,
+96|1025|327.3|2.7| fistfights over firewood, and over everything,
+97|1031|330.3|2.4| the same low red sun hanging at
+98|1038|332.7|2.3| the edge of the world like a coin that won't fall.
+99|1049|335.4|1.7| You build a small house from scrap.
+100|1056|337.5|2.5| You teach Luna to garden in the shade of a broken wall.
+101|1068|340.3|1.8| Nobody has a day or a night anymore.
+102|1076|342.5|3.2| Just a long, strange, soft evening that never ends.
+103|1085|346.1|2.8| And that's when Luna asks the question that breaks your heart.
+104|1096|349.3|4.8| You're walking home from the well one afternoon if you can call it that. She's holding your hand.
+105|1114|354.5|4.4| She looks up at the sky, completely clear, and says, Dad, what's a star?
+106|1128|359.3|1.5| You stop. What do you mean?
+107|1134|361.1|5.0| The kids at school keep talking about them. Some people say they're lights. Some people say they're a lie.
+108|1153|366.5|3.2| She shrugs. Have I ever seen one? You open your mouth.
+109|1164|370.0|1.4| You realize she hasn't.
+110|1168|371.9|2.3| You're standing in a sky that's bright from edge to edge.
+111|1179|374.5|4.7| And the stars are still up there, they always were. But in the daytime, you can't see them.
+112|1197|379.7|1.3| The sun is too bright.
+113|1202|381.4|3.3| The world on this side of the planet will never see a star again.
+114|1216|385.0|2.4| An entire generation of children will grow up,
+115|1224|387.7|3.6| believing the night sky is just a story. You think of Theo,
+116|1236|391.7|2.1| and you finally understand why he went.
+117|1243|394.1|3.0| That night, or what passes for it, you pack a bag.
+118|1254|397.6|2.1| You tell Luna you're going on an adventure.
+119|1262|400.1|1.9| You tell your neighbor to watch the house.
+120|1270|402.4|3.5| You tell yourself it's only a few days. You turn your back on the sun,
+121|1285|406.2|1.6| and you start walking toward the dark.
+122|1292|408.2|3.7| It's the strangest trip of your life. At first, nothing changes.
+123|1303|412.4|1.9| The sun is behind you, low and red.
+124|1311|414.7|4.4| Your shadow stretches out ahead like a long thin ghost. You walk for days.
+125|1325|419.6|4.3| Then the shadow gets longer and longer, and the light on your back starts to feel thin.
+126|1342|424.3|3.4| The ground gets colder, frost on the grass, frozen puddles.
+127|1352|428.0|4.9| At one point, you pass a small village that's been abandoned in a hurry. A teddy bear in a window,
+128|1372|433.4|0.9| a half -eaten meal.
+129|1376|434.7|5.1| You look at it too long, and Luna squeezes your hand. Dad, yeah? Is it going to get dark?
+130|1395|440.2|5.2| Yes. Is it going to be scary? You think about it. It might be, you say, but I'll be right here.
+131|1416|445.5|2.0| On the ninth day, you crest a small small small small.
+132|1427|447.9|2.3| The wind is sharp, and it smells like snow,
+133|1436|450.5|5.1| and you look back, and you see something no one on the planet has seen in a long time. The sun,
+134|1457|455.9|1.5| not hanging in the middle of the sky,
+135|1465|457.8|2.4| not burning overhead, setting, sinking,
+136|1470|460.7|2.4| slowly and possibly behind the curve of the hill.
+137|1479|463.5|2.3| The edges turn gold, then pink, then purple.
+138|1487|466.3|2.3| The clouds light up like lanterns.
+139|1493|468.8|3.4| Luna's mouth falls open. Dad is that, yes,
+140|1501|472.5|3.8| the sun is going to bed, you laugh, you cry, you hold her tight, and
+141|1516|476.3|4.1| the two of you watch as the very last piece of light slides below the edge of the world.
+142|1535|480.8|3.6| And then, for the first time in her entire life, your daughter sees darkness.
+143|1549|484.8|5.2| She doesn't scream, she doesn't cry. She just whispers, oh, and then she looks up. Above you,
+144|1566|490.3|4.3| one by one, thousands of tiny lights begin to appear. Dozens, then hundreds,
+145|1579|494.9|1.9| then so many you stop trying to count.
+146|1587|497.3|4.5| A river of white across the black, the whole sky alive. What are they?
+147|1601|502.1|2.0| She whispers. Stars. Are they real?
+148|1607|504.5|4.3| They're the realest things there are, and you hear a sound behind you. A crunch of boots on snow.
+149|1626|509.1|3.0| A tall figure in a heavy coat with a long white beard,
+150|1638|512.5|2.0| a thermos and a telescope on his back.
+151|1646|514.8|1.6| You took your time, says Theo.
+152|1652|516.8|3.8| You hug him so hard you both nearly fall over. His hands are shaking.
+153|1666|521.0|4.3| His face is chapped from the cold. He looks 10 years older. I told you, he says,
+154|1683|525.5|1.1| I'd keep a place for you.
+155|1689|526.9|3.8| He's built a small camp at the edge of the dark, a few tents, a stove,
+156|1705|531.1|2.9| and in the center of it all, Gertrude pointed at the sky.
+157|1717|534.4|4.7| He sets Luna on a box, adjusts the telescope, and tells her to look. She leans in.
+158|1734|539.1|3.9| She sees a bright, shimmering ring. That's Saturn, says Theo.
+159|1744|543.4|2.2| Luna doesn't say anything for a very long time.
+160|1753|546.0|3.4| Then she says in the smallest voice, it's real. It's real.
+161|1764|549.9|2.3| And it's been there the whole time? The whole time.
+162|1774|552.7|1.6| The three of you stay all night.
+163|1781|554.8|3.5| If you can call it that, you drink hot chocolate, you count shooting stars.
+164|1795|558.6|2.8| At one point, Luna falls asleep on Theo's shoulder,
+165|1804|561.7|2.7| snoring with a star chart stuck to her cheek.
+166|1813|564.8|2.7| You and your brother sit quietly, watching the sky.
+167|1822|567.9|2.6| You know what the real problem is? He says, what?
+168|1832|571.0|1.6| We never needed to lose the sun.
+169|1839|573.0|2.2| We just needed to lose the night. He smiles.
+170|1848|575.6|2.6| The best parts of life aren't the ones that never end.
+171|1859|578.5|5.1| They're the ones that make room for something else. In the months that follow, something strange happens.
+172|1876|584.0|5.1| The people in the twilight belt notice that the terminator isn't completely still. It drifts a little.
+173|1893|589.5|2.1| A few feet a day, then a few miles.
+174|1902|592.1|4.7| And a handful of engineers say, what if we follow it? They build a city on wheels.
+175|1919|597.2|2.2| It rolls slowly along the edge of the dusk.
+176|1928|599.6|4.9| Every few weeks, it shifts just enough to give its people a taste of both. A little sunrise,
+177|1946|605.0|1.9| a little sunset, a little night.
+178|1952|607.3|1.6| Nobody lives in a single day anymore.
+179|1959|609.3|2.7| They live in a slow, rolling, moving evening.
+180|1967|612.3|2.3| Kids call it the walking city. Look up.
+181|1975|615.0|3.3| Someone on the roof says, look up. And someone always does.
+182|1986|618.7|4.4| Not bad for a dad who just wanted to answer one little question. You lost the days,
+183|2003|623.5|0.4| the seasons,
+184|2005|624.2|2.2| and a world where the sun always came back.
+185|2014|626.8|1.9| You nearly lost your daughter in the dark.
+186|2022|629.0|2.7| But you learned that you don't need the whole sky to be bright.
+187|2035|632.2|2.7| You just need someone to share the night with. So tell me,
+188|2047|635.3|3.0| if the sun never set, would you stay in the light forever?
+189|2059|638.6|3.3| Or would you walk into the dark just to see the stars?
